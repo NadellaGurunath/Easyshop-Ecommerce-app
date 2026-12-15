@@ -8,7 +8,7 @@ spec:
     spec:
       containers:
       - name: migration
-        image: gurunath486/easyshop-migration:1
+        image: gurunath486/easyshop-migration:6
         imagePullPolicy: Always
         env:
         - name: MONGODB_URI
